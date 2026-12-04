@@ -1,0 +1,6 @@
+input.txt
+.DS_Store
+
+# Go test and debugger binaries
+*.test
+__debug_bin*
